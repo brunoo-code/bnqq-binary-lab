@@ -22,6 +22,8 @@ Entropy is a triage signal. A high value can indicate compression or packing, bu
 
 The source was reviewed locally. The current Windows workstation did not have CMake or a C++ compiler available in PATH, so a binary build is not claimed by this commit. The CMake project is ready for a Visual Studio or CI runner.
 
+The report fields are described in [docs/report-schema.md](docs/report-schema.md). The repository also includes a PowerShell smoke check for the project layout and parser entry points.
+
 ## Scope
 
 The first version focuses on the PE headers and section table. Planned extensions include import-directory decoding, overlay detection, reproducible JSON schemas and comparison of two builds.
